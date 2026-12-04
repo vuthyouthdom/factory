@@ -1,0 +1,10 @@
+.DS_Store
+factory/factory.db
+factory/factory.db-shm
+factory/factory.db-wal
+factory/state.js
+factory/runs/
+factory/node_modules/
+factory/.env.test
+worktrees/
+*.log

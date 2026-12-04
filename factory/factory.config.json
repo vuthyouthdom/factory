@@ -1,0 +1,23 @@
+{
+  "workspaceName": "Software Factory",
+  "workspaceMode": "auto",
+  "projectsRoot": ".",
+  "ignoreDirs": ["factory", "worktrees", "docs", "old", "node_modules", ".git"],
+  "protectedPaths": [".env", ".env.*", "*/.env", "factory/"],
+  "docs": {
+    "architecture": [],
+    "rules": []
+  },
+  "stacks": {
+    "autoDetect": true,
+    "surfaces": {}
+  },
+  "routing": {
+    "heavyKeywords": [],
+    "uiKeywords": ["modal", "dialog", "drawer", "responsive", "mobile", "dark mode", "layout"]
+  },
+  "security": {
+    "presets": ["common", "node"],
+    "extraRules": []
+  }
+}
